@@ -1,4 +1,7 @@
 # Patel Lab
+Group Leader: Asha Patel 
+View my Imperial profile:
+[Imperial College Profile](https://profiles.imperial.ac.uk/asha.patel)
 
 ## Modulating tissue homeostasis for disease modifying therapies using RNA technologies
 
@@ -99,8 +102,6 @@ We welcome collaborations across respiratory biology, tissue repair, regenerativ
 ## Contact
 
 ### Asha Patel Lab
-
-asha.patel@imperial.ac.uk
 
 Imperial College London
 
