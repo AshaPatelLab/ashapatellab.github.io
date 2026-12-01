@@ -2,19 +2,18 @@
 
 ## Understanding Airway Health and Disease Through Integrative Biology
 
-The Asha Patel Lab investigates the biological mechanisms that maintain airway health and contribute to respiratory disease.
+The Patel Lab investigates biological mechanisms that maintain tissue homeostasis using genetic tools
 
-Based at Imperial College London, our research integrates cellular, molecular and translational approaches to understand airway function across the life course and identify opportunities to improve respiratory health.
+Based at Imperial College London, our research integrates cellular, molecular and translational approaches to understand repair and regeneration pathways function to identify opportunities to improve diseases underpinned by fibrosis, injury and uncontrolled cell growth.
 
 ### Research Areas
 
-- Airway biology
-- Respiratory disease mechanisms
-- Development and repair
-- Translational respiratory science
+- Topical RNA delivery to airway and skin
+- Pharmaceutical chemistry
+- RNA Formulation in polymer lipid nanoparticles
 
 ### Contact
 
 Asha Patel  
 Imperial College London  
-a.patel@imperial.ac.uk
+asha.patel@imperial.ac.uk
